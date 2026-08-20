@@ -233,4 +233,4 @@ These boundaries are deliberate: the hackathon version demonstrates a complete, 
 
 ## License
 
-MIT
+Apache 2.0
